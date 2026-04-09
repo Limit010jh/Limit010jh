@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the best AI tools for professional work. A curated directory of top AI software for productivity, design, writing, and coding.">
+    <title>AIWorks | The Best AI for Work</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <header class="header">
+        <div class="container nav-container">
+            <h1 class="logo">AI<span>Works</span></h1>
+            <nav class="nav">
+                <a href="#directory" class="nav-link">Directory</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#submit" class="btn btn-primary">Submit Tool</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <h2 class="hero-title">Supercharge Your Work<br>With <span class="gradient-text">Artificial Intelligence</span></h2>
+            <p class="hero-subtitle">Discover our curated directory of the best AI tools to boost your productivity, elevate your coding, and transform your workflow.</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="searchInput" placeholder="Search for tools (e.g., Copilot, Midjourney)...">
+                </div>
+            </div>
+        </section>
+
+        <section id="directory" class="directory-section container">
+            <div class="filters" id="categoryFilters">
+                <button class="filter-btn active" data-filter="all">All Tools</button>
+                <button class="filter-btn" data-filter="coding">Coding</button>
+                <button class="filter-btn" data-filter="writing">Writing & Content</button>
+                <button class="filter-btn" data-filter="design">Design & Visual</button>
+                <button class="filter-btn" data-filter="productivity">Productivity</button>
+            </div>
+
+            <div class="tools-grid" id="toolsGrid">
+                <!-- Tool cards will be populated here via JavaScript -->
+            </div>
+            <div id="noResults" class="no-results hidden">
+                <p>No AI tools found. Try adjusting your search.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>&copy; 2026 AIWorks Directory. Elevating everyday work with AI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

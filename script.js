@@ -5,7 +5,7 @@ const toolsData = [
         category: "writing",
         description: "Advanced conversational AI by OpenAI for drafting emails, brainstorming, and editing text.",
         icon: "💬",
-        url: "#"
+        url: "https://chatgpt.com"
     },
     {
         id: 2,
